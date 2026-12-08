@@ -24,7 +24,7 @@ PROJECT_FILES = [
     "pipeline_prefect.py",
     "app.py",
 ]
-DEFAULT_IMAGE_NAME = os.getenv("DOCKER_IMAGE_NAME", "youssef_jaouani_mlops")
+DEFAULT_IMAGE_NAME = os.getenv("DOCKER_IMAGE_NAME", "youssef_jaouani_dasi3_mlops")
 DEFAULT_REPO_URL = os.getenv(
     "GIT_REPO_URL", "https://github.com/Youssef4doll/youssef_jaouani_mlops.git"
 )

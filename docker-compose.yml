@@ -13,7 +13,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: youssefjaouani/youssef_jaouani_mlops:latest
+    image: youssefjaouani/youssef_jaouani_dasi3_mlops:latest
     container_name: mlops-fastapi-app
     ports:
       - "8000:8000"

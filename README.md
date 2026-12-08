@@ -27,7 +27,7 @@ python main.py --step all                     # Atelier 2
 python pipeline_prefect.py --flow all         # Atelier 3 (code checks + ML)
 python pipeline_prefect.py --flow api         # Atelier 4 -> http://127.0.0.1:8000/docs
 python pipeline_prefect.py --flow cd \
-  --image-name youssef_jaouani_mlops --dockerhub-user youssefjaouani --push   # Atelier 6
+  --image-name youssef_jaouani_dasi3_mlops --dockerhub-user youssefjaouani --push   # Atelier 6
 ```
 
 ### Example request
@@ -49,8 +49,8 @@ prefect deployment run 'all/ml-pipeline-all'                  # T3
 ## Docker
 
 ```bash
-docker pull youssefjaouani/youssef_jaouani_mlops:latest
-docker run -d -p 8000:8000 youssefjaouani/youssef_jaouani_mlops:latest
+docker pull youssefjaouani/youssef_jaouani_dasi3_mlops:latest
+docker run -d -p 8000:8000 youssefjaouani/youssef_jaouani_dasi3_mlops:latest
 # Full stack (API :8000 + MLflow :5000)
 docker compose up -d
 ```
