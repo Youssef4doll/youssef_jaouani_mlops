@@ -1,0 +1,26 @@
+services:
+  mlflow:
+    build:
+      context: .
+      dockerfile: Dockerfile.mlflow
+    container_name: mlops-mlflow-server
+    ports:
+      - "5000:5000"
+    volumes:
+      - mlflow_data:/mlflow
+
+  fastapi-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: youssefjaouani/youssef_jaouani_mlops:latest
+    container_name: mlops-fastapi-app
+    ports:
+      - "8000:8000"
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+    depends_on:
+      - mlflow
+
+volumes:
+  mlflow_data:
